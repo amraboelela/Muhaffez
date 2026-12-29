@@ -66,14 +66,15 @@ extension MuhaffezViewModel {
                 advanceLine()
             }
         }
-        if quranModel.isRightPage(forAyahIndex: currentLineIndex) {
-            print("updatePages, quranModel.isRightPage")
+        // Not currentLineIndex: after a page's last aya it already points to the next page
+        if currentPageIsRight {
+            print("updatePages, currentPageIsRight")
             if !tempPage.isEmpty {
                 tempPage.pageType = .right
                 rightPage = tempPage
             }
         } else {
-            print("updatePages, !quranModel.isRightPage")
+            print("updatePages, !currentPageIsRight")
             if !tempPage.isEmpty {
                 tempPage.pageType = .left
                 leftPage = tempPage
