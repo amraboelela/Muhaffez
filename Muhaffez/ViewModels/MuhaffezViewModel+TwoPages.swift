@@ -103,7 +103,7 @@ extension MuhaffezViewModel {
     private func attributedWord(for word: String, matched: Bool) -> AttributedString {
         var attributedWord = AttributedString(word)
         attributedWord.foregroundColor = matched ? .primary : .red
-        attributedWord.font = .custom("Traditional Arabic", size: 28)
+        attributedWord.font = .custom("Traditional Arabic", size: 29)
         return attributedWord
     }
 
@@ -124,7 +124,7 @@ extension MuhaffezViewModel {
         let surahName = quranModel.surahNameFor(ayahIndex: ayaIndex)
         let separator = AttributedString("\n\t\t\t\t\t")
         var name = AttributedString("سورة \(surahName)")
-        name.font = .custom("Traditional Arabic", size: 30)
+        name.font = .custom("Traditional Arabic", size: 31)
         name.underlineStyle = Text.LineStyle.single
         let separator2 = AttributedString("\n\n")
         return separator + name + separator2
